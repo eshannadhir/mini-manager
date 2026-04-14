@@ -1,0 +1,48 @@
+[
+    {
+        "id": 1776125993,
+        "nama": "belajar javascript",
+        "deskripsi": "pelajaran dasar java script",
+        "foto": "https://dorangadget.com/wp-content/uploads/2024/08/LAPTOP-UNTUK-PROGRAMMER-762x400.jpg",
+        "kategori": "sekolah"
+    },
+    {
+        "id": 1776126219,
+        "nama": "berolahraga pagi",
+        "deskripsi": "joging 30 menit di lapangan",
+        "foto": "https://www.astronauts.id/blog/wp-content/uploads/2022/09/Ini-Waktu-yang-Tepat-Untuk-Jogging-Jangan-Sampai-Salah-1024x683.jpg",
+        "kategori": "pribadi"
+    },
+    {
+        "id": 1776131004,
+        "nama": "buku",
+        "deskripsi": "pelajaran dasar java script",
+        "foto": "https://id-live-01.slatic.net/p/2a73da27f2f5788029b1736126978d96.jpg",
+        "kategori": "sekolah",
+        "deadline": "2026-04-14T09:43"
+    },
+    {
+        "id": 1776131218,
+        "nama": "tes",
+        "deskripsi": "pelajaran dasar java script",
+        "foto": "https://res.cloudinary.com/dycihkdzs/image/upload/c_fill,f_auto/cloud/download/cara-beli-alat-kesehatan-untuk-digunakan-di-rumah-05042023-091120.jpg",
+        "kategori": "lainnya",
+        "deadline": "2026-04-13T13:51"
+    },
+    {
+        "id": 1776131259,
+        "nama": "tes",
+        "deskripsi": "joging 30 menit di lapangan",
+        "foto": "https://soc-phoenix.s3-ap-southeast-1.amazonaws.com/wp-content/uploads/2018/05/27122220/shutterstock_517422088.jpg",
+        "kategori": "sekolah",
+        "deadline": "2026-04-14T09:47"
+    },
+    {
+        "id": 1776131723,
+        "nama": "tes",
+        "deskripsi": "pelajaran dasar java script",
+        "foto": "https://id-live-01.slatic.net/p/2a73da27f2f5788029b1736126978d96.jpg",
+        "kategori": "sekolah",
+        "deadline": "2026-04-14T13:00"
+    }
+]
